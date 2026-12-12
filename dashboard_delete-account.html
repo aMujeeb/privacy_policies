@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account — Bulking Dashboard</title>
+  <style>
+    :root {
+      --ink: #242121;
+      --ink-65: rgba(36, 33, 33, 0.65);
+      --ink-55: rgba(36, 33, 33, 0.55);
+      --ink-12: rgba(36, 33, 33, 0.12);
+      --teal: #46BA9A;
+      --on-teal: #04342C;
+      --orange-soft: rgba(255, 161, 73, 0.20);
+      --on-orange: #7A3F0A;
+      --cream: #E7E4DD;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: var(--ink);
+      color: var(--white);
+      padding: 28px 20px;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    main {
+      max-width: 760px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 22px 24px;
+      border: 1px solid var(--ink-12);
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14.5px;
+      color: var(--ink-65);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+      color: var(--ink-65);
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: var(--teal);
+      color: var(--on-teal);
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+
+    .cta-btn:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .warning-box {
+      background: var(--orange-soft);
+      color: var(--on-orange);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      font-weight: 500;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-55);
+      padding: 8px 16px 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="badge">Bulking Dashboard · Account &amp; Data</div>
+      <h1>Delete Your Account</h1>
+      <p>App: Bulking Dashboard · Developer: MujApps</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>How to Request Account Deletion</h2>
+      <p>
+        You can permanently delete your <strong>Bulking Dashboard</strong> account and all associated
+        cloud data at any time by following these steps:
+      </p>
+      <ol>
+        <li>
+          Send an email from the <strong>email address registered to your Bulking Dashboard account</strong>
+          to <a href="mailto:support@bulkingdash.com?subject=Account%20Deletion%20Request%20%E2%80%94%20Bulking%20Dashboard&body=Please%20permanently%20delete%20my%20Bulking%20Dashboard%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%3A%20">support@bulkingdash.com</a>.
+        </li>
+        <li>
+          Use the subject line <strong>"Account Deletion Request — Bulking Dashboard"</strong>.
+        </li>
+        <li>
+          We will verify your request and permanently delete your account and cloud records within
+          <strong>7 days</strong>, then send you a confirmation email.
+        </li>
+      </ol>
+      <a
+        class="cta-btn"
+        href="mailto:support@bulkingdash.com?subject=Account%20Deletion%20Request%20%E2%80%94%20Bulking%20Dashboard&body=Please%20permanently%20delete%20my%20Bulking%20Dashboard%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%3A%20"
+      >
+        Request Account Deletion via Email
+      </a>
+      <div class="warning-box">
+        Account deletion is permanent and cannot be undone. Once processed, your synced meal history and
+        body-progress records cannot be recovered.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What Data Is Deleted</h2>
+      <p>When your deletion request is completed, we permanently erase all of the following from our servers:</p>
+      <ul>
+        <li><strong>Authentication Account:</strong> Your email address and Supabase Auth user record.</li>
+        <li><strong>Athlete Profile:</strong> Name, age, sport, position, target weight, and macro goals.</li>
+        <li><strong>Nutrition History:</strong> All synced daily food log entries and logged meal combos.</li>
+        <li><strong>Body Progress History:</strong> All synced weight, height, and BMI check-in records.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data Retention &amp; Local Device Data</h2>
+      <ul>
+        <li>
+          <strong>Cloud Data:</strong> No personal account or health data is retained on our servers after
+          your deletion request is completed (within 7 days).
+        </li>
+        <li>
+          <strong>Local Device Storage:</strong> Because Bulking Dashboard works offline-first, any cached
+          copy stored locally on your phone can be removed immediately by uninstalling the app or clearing
+          app storage in your device settings.
+        </li>
+      </ul>
+      <p>
+        For full details on how we handle data, see our <a href="privacy-policy.html">Privacy Policy</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 MujApps · Bulking Dashboard
+  </footer>
+</body>
+</html>
