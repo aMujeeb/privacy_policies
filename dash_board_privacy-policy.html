@@ -1,1 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Bulking Dashboard</title>
+  <style>
+    :root {
+      --ink: #242121;
+      --ink-65: rgba(36, 33, 33, 0.65);
+      --ink-55: rgba(36, 33, 33, 0.55);
+      --ink-12: rgba(36, 33, 33, 0.12);
+      --teal: #46BA9A;
+      --teal-soft: rgba(70, 186, 154, 0.12);
+      --cream: #E7E4DD;
+      --white: #FFFFFF;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: var(--ink);
+      color: var(--white);
+      padding: 28px 20px;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    main {
+      max-width: 760px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 22px 24px;
+      border: 1px solid var(--ink-12);
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14.5px;
+      color: var(--ink-65);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 10px;
+      color: var(--ink-65);
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight {
+      background: var(--teal-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--ink);
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-55);
+      padding: 8px 16px 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="badge">Bulking Dashboard · Legal</div>
+      <h1>Privacy Policy</h1>
+      <p>Effective Date: December 12, 2026 · Developer: MujApps</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>Bulking Dashboard</strong> is an offline-first nutrition and body-progress tracking
+        application built for athletes. Your privacy matters to us. This Privacy Policy explains what
+        information we collect, how we use and protect it, and the choices you have regarding your data.
+      </p>
+      <div class="highlight">
+        <strong>Summary:</strong> We only collect the data needed to run your nutrition and weight-tracking
+        account. We do <strong>not</strong> sell your personal data, and we do <strong>not</strong> use
+        third-party advertising SDKs or ad trackers.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Information We Collect</h2>
+      <p>When you create an account and use Bulking Dashboard, we collect and store:</p>
+      <ul>
+        <li>
+          <strong>Account &amp; Authentication Data:</strong> Your email address and encrypted
+          authentication credentials, handled securely by Supabase Auth.
+        </li>
+        <li>
+          <strong>Athlete Profile Details:</strong> Name, age, sport and playing position, current
+          weight, height, target weight, and daily calorie &amp; macronutrient goals.
+        </li>
+        <li>
+          <strong>Nutrition &amp; Progress Logs:</strong> Foods and meal combos you log, meal slots,
+          serving counts, body-progress weigh-ins, and calculated BMI.
+        </li>
+      </ul>
+      <p>
+        We do <strong>not</strong> collect location data, contacts, photos, microphone/camera recordings,
+        or advertising identifiers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. How We Use Your Information</h2>
+      <ul>
+        <li>Authenticate your account and keep your session secure.</li>
+        <li>Calculate your daily calorie/macronutrient progress, BMI, weight trends, and weekly adherence.</li>
+        <li>Back up and synchronize your profile, meal logs, and weigh-ins across your devices.</li>
+        <li>Send one-time password recovery codes when you request a password reset.</li>
+        <li>Respond to support inquiries when you email us.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Data Storage, Security &amp; Third-Party Services</h2>
+      <p>
+        Bulking Dashboard is designed offline-first: your logs are stored locally on your device so the
+        app works without an internet connection, and synced securely over <strong>HTTPS/TLS</strong>
+        using signed Bearer JWT tokens when online.
+      </p>
+      <p>We rely on the following trusted infrastructure providers solely to operate the app:</p>
+      <ul>
+        <li><strong>Supabase:</strong> User authentication, JWT verification, and password recovery.</li>
+        <li><strong>Google Cloud:</strong> Hosting for our backend synchronization API and database.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Data Retention &amp; Account Deletion</h2>
+      <p>
+        We retain your account and nutrition logs for as long as your account remains active so you can
+        track long-term progress.
+      </p>
+      <p>
+        You may request deletion of your account and all associated cloud data (authentication record,
+        athlete profile, food logs, and body-progress entries) at any time by following the instructions
+        on our <a href="delete-account.html">Account Deletion page</a> or by emailing us at
+        <a href="mailto:support@bulkingdash.com">support@bulkingdash.com</a> from your registered email
+        address. Deletion requests are processed within <strong>7 days</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Bulking Dashboard is not directed to children under the age of 13, and we do not knowingly
+        collect personal information from children under 13. If you believe a child has provided us with
+        personal data, please contact us so we can promptly delete it.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time as new features are added. Any updates will
+        be posted on this page with an updated effective date.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or your data, please contact us at:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:support@bulkingdash.com">support@bulkingdash.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 MujApps · Bulking Dashboard
+  </footer>
+</body>
+</html>
